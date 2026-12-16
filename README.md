@@ -143,12 +143,12 @@ These findings highlight differences in sales performance and profitability acro
 
 ### Excel Dashboard
 
-![Excel Dashboard](screenshots/Excel_Dashboard.png)
+![Excel Dashboard](../Screenshots/Excel_Dashboard.png)
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](screenshots/PowerBI_Dashboard.png)
+![Power BI Dashboard](../Screenshots/PowerBI_Dashboard.png)
 
 ### Power BI Dashboard - Region Filter
 
-![Power BI Region Filter](screenshots/PowerBI_Region_Filter.png)
+![Power BI Region Filter](../Screenshots/PowerBI_Region_Filter.png)
